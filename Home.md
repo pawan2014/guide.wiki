@@ -121,6 +121,33 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/mas
 sudo apt-get install terminator
 ```
 
+## Bash RC
+Below are the shortcuts command for running the basic commands
+```
+alias mc='mvnrun clean $@'
+alias mci='mvnrun clean install -DskipTests'
+alias msbr='mvnrun spring-boot:run $@'
+alias msbrl='msbr -Dspring.profiles.active=local'
+
+below are git shortcuts
+
+alias ga='git add '
+alias gb='git branch '
+alias gc='git commit'
+alias gd='git diff'
+alias go='git checkout '
+alias gk='gitk --all&'
+alias gx='gitx --all'
+alias got='git '
+alias get='git '
+alias gp='git pull'
+alias gcom='git checkout master'
+alias glg='git log --graph --oneline --decorate --all'
+alias gl='git log'
+alias gld='git log --pretty=format:"%h %ad %an %s" --date=short --all'
+alias gm='git merge --no-ff'
+```
+
 # Neo4J
 ```
 docker pull neo4j
@@ -204,3 +231,4 @@ If getting EACCES: permission denied, access then do chown
 ```
 sudo chown -R $USER /usr/lib/nodejs/node-v8.11.1-linux-x64
 ```
+
