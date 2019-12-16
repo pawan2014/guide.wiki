@@ -44,7 +44,18 @@ spring.datasource.validationQuery = SELECT
 ```
 Stop              docker stop $(docker ps -a -q)
 Remove Container  docker rm $(docker ps -a -q)
+
+
 ```
+Most current Linux distributions (RHEL, CentOS, Fedora, Ubuntu 16.04 and higher) use systemd to manage which services start when the system boots.
+```
+Docker Daemon     sudo systemctl restart docker
+                  sudo systemctl daemon-reload
+                  sudo systemctl enable docker
+To Disable        sudo systemctl disable docker
+
+```
+
 ## Compose install
 ```
 sudo curl -L "https://github.com/docker/compose/releases/download/1.24.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
@@ -67,3 +78,10 @@ docker run -d -p 8080:8080 -p 1521:1521 -v /my/oracle/data:/u01/app/oracle sath8
 Cache a password
 ```git config --global credential.helper 'cache --timeout=3600'
 ```
+# Virtual Box Guest Addition
+```
+sudo apt update
+sudo apt upgrade
+sudo apt install build-essential
+```
+Also Look [howto-installing-gnu-c-compiler-development-environment-on-ubuntu](https://www.cyberciti.biz/faq/howto-installing-gnu-c-compiler-development-environment-on-ubuntu/)
