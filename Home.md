@@ -1,4 +1,4 @@
-Welcome to the guide wiki!
+## ## # Welcome to the guide wiki!
 
 # How to Java on Linux
 PPA for installing java is https://launchpad.net/~openjdk-r/+archive/ubuntu/ppa
@@ -85,3 +85,13 @@ sudo apt upgrade
 sudo apt install build-essential
 ```
 Also Look [howto-installing-gnu-c-compiler-development-environment-on-ubuntu](https://www.cyberciti.biz/faq/howto-installing-gnu-c-compiler-development-environment-on-ubuntu/)
+
+@ ZSH
+zsh is an interactive UNIX shell and a powerful command line interpreter for scripting languages, including shell scripting.
+```
+apt install zsh
+
+#Oh-my-zsh
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
+#in case the shell is not changed then first change manually chsh -s /bin/zsh
+```
