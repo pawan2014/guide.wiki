@@ -41,9 +41,10 @@ spring.datasource.validationQuery = SELECT
 
 # Docker 
 ## Commands
-Stop             docker stop $(docker ps -a -q)
-Remove Container docker rm $(docker ps -a -q)
-
+```
+Stop              docker stop $(docker ps -a -q)
+Remove Container  docker rm $(docker ps -a -q)
+```
 ## Compose install
 ```
 sudo curl -L "https://github.com/docker/compose/releases/download/1.24.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
