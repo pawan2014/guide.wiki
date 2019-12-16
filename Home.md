@@ -13,3 +13,6 @@ $ sudo apt-get install openjdk-8-jdk
 
 More than one Java version installed on your system use the following command to switch versions:
 `sudo update-alternatives --config java`
+
+# VCode
+`sudo snap install --classic code`
