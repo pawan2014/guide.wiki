@@ -40,9 +40,29 @@ spring.datasource.validationQuery = SELECT
 ```
 
 # Docker 
+## Commands
+Stop             docker stop $(docker ps -a -q)
+Remove Container docker rm $(docker ps -a -q)
+
 ## Compose install
 ```
 sudo curl -L "https://github.com/docker/compose/releases/download/1.24.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
 sudo chmod +x /usr/local/bin/docker-compose
 docker-compose --version
+```
+## Running oracle on linux
+[Download from https://hub.docker.com/r/sath89/oracle-xe-11g/ ](https://hub.docker.com/r/sath89/oracle-xe-11g/)
+Run with 8080 and 1521 ports opened:
+
+```
+docker pull sath89/oracle-xe-11g
+docker run -d -p 8080:8080 -p 1521:1521 sath89/oracle-xe-11g
+
+#Run with data on host and reuse it:
+docker run -d -p 8080:8080 -p 1521:1521 -v /my/oracle/data:/u01/app/oracle sath89/orac
+```
+
+# Git Commands
+Cache a password
+```git config --global credential.helper 'cache --timeout=3600'
 ```
