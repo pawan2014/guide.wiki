@@ -44,6 +44,7 @@ spring.datasource.validationQuery = SELECT
 ```
 Stop              docker stop $(docker ps -a -q)
 Remove Container  docker rm $(docker ps -a -q)
+Remove all exited containers  docker rm $(docker ps -a -f status=exited -q)
 
 
 ```
@@ -149,4 +150,55 @@ sudo docker run --name pk2-postgres -e POSTGRES_PASSWORD=admin -d -p 5432:5432 p
 docker rm pk2-postgres
 
 #default username is postgres 
+
+#postgres client
+docker run -it --rm --link pk2-postgres:postgres postgres psql -h postgres -U postgres
+```
+
+# Maven Installation
+```
+sudo apt-get install maven
+sudo apt-get install default-jdk
+```
+Installing a jar file into the maven repo
+
+```
+mvn install:install-file -Dfile={Path/to/your/ojdbc7.jar} -DgroupId=com.oracle -DartifactId=ojdbc7 -Dversion=12.1.0 -Dpackaging=jar
+mvn install:install-file -Dfile={Path/to/your/ojdbc6.jar} -DgroupId=com.oracle -DartifactId=ojdbc6 -Dversion=11.2.0 -Dpackaging=jar
+```
+
+# Node JS
+```
+sudo apt-get install nodejs
+sudo apt-get install npm
+sudo ln -s "$(which nodejs)" /usr/bin/node
+```
+Other way to install the latest version. Unzip the binary archive in /usr/lib/nodejs
+
+```
+sudo mkdir /usr/lib/nodejs
+sudo tar -xJvf node-v8.9.4-linux-x64.tar.xz -C /usr/lib/nodejs
+sudo mv /usr/lib/nodejs/node-v8.9.4-linux-x64 /usr/lib/nodejs/node-v8.9.4
+```
+Set the environment variable ~/.profile, add below to the end
+# Nodejs export NODEJS_HOME=/usr/lib/nodejs/node-v8.9.4 export PATH=$NODEJS_HOME/bin:$PATH
+
+Refresh profile
+. ~/.profile
+
+```
+#Test installation
+$ node -v
+$ npm version
+```
+
+To remove
+```
+sudo apt-get purge nodejs  or
+sudo apt-get purge --auto-remove nodejs
+```
+
+If getting EACCES: permission denied, access then do chown
+```
+sudo chown -R $USER /usr/lib/nodejs/node-v8.11.1-linux-x64
 ```
