@@ -181,7 +181,9 @@ sudo tar -xJvf node-v8.9.4-linux-x64.tar.xz -C /usr/lib/nodejs
 sudo mv /usr/lib/nodejs/node-v8.9.4-linux-x64 /usr/lib/nodejs/node-v8.9.4
 ```
 Set the environment variable ~/.profile, add below to the end
-# Nodejs export NODEJS_HOME=/usr/lib/nodejs/node-v8.9.4 export PATH=$NODEJS_HOME/bin:$PATH
+```
+export NODEJS_HOME=/usr/lib/nodejs/node-v8.9.4 export PATH=$NODEJS_HOME/bin:$PATH
+```
 
 Refresh profile
 . ~/.profile
