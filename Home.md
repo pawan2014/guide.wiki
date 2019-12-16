@@ -1,6 +1,6 @@
 ## ## # Welcome to the guide wiki!
 
-[Spring Boot](../Spring-Boot)
+[Spring Boot](https://github.com/pawan2014/guide/wiki/Spring-Boot)
 
 # How to Java on Linux
 PPA for installing java is https://launchpad.net/~openjdk-r/+archive/ubuntu/ppa
