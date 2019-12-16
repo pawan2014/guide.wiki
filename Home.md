@@ -1,5 +1,7 @@
 ## ## # Welcome to the guide wiki!
-[You can use numbers for reference-style link definitions][1]
+
+[Spring Boot](/wiki/Spring-Boot)
+
 # How to Java on Linux
 PPA for installing java is https://launchpad.net/~openjdk-r/+archive/ubuntu/ppa
 
