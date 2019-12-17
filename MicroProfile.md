@@ -36,4 +36,5 @@ like
  Spring Cloud Security                    | MicroProfile JWT Propagation 
  Spring Boot Actuator                     | MicroProfile Health Check & Metrics 
 ```
-                          
+
+Spring BOOT is a packages as Fat JARs	where as  micro profile as Thin/Skinny JARs. They can also be generated as exe native to the platform and can be run as a executable file.              
