@@ -24,3 +24,16 @@ Each vendor implement there own implementation of the micro profile specificatio
 * Choose the implementation that works best for you
 
 > Note that few of the common concerns that need to be addressed while building the microservice are part of the specification. Config, Fault tolerance, JWT propagation, Health Check, Metrics, Open Tracing , OpenAPI are all inbuilt and uses opensource framework
+
+### What id the difference between Spring BOOT and Microprofile
+one major difference is that Microprofile implements all the Java EE JSR where as spring use the equivalent implementation.
+like 
+```
+ Spring MVC vrs                           | JAX-RS 
+ Spring IoC &                             | DI vrs CDI 
+ Spring Boot Config/Spring Cloud Config   | MicroProfile Config 
+ Netflix Hystrix	                  | MicroProfile Fault Tolerance 
+ Spring Cloud Security                    | MicroProfile JWT Propagation 
+ Spring Boot Actuator                     | MicroProfile Health Check & Metrics 
+```
+                          
