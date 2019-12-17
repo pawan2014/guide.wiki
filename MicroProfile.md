@@ -22,4 +22,5 @@ Each vendor implement there own implementation of the micro profile specificatio
 * Develop applications that run on multiple MicroProfile implementations
 * Run by the community with no single vendor in control.
 * Choose the implementation that works best for you
-* Health Check, Metrics .Open Tracing are all inbuilt and use opensource framework
+
+Note that few of the common concerns that need to be addressed while building the microservice are part of the specification. Config, Fault tolerance, JWT propagation, Health Check, Metrics, Open Tracing , OpenAPI are all inbuilt and uses opensource framework
