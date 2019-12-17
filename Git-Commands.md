@@ -1,7 +1,7 @@
-Git
+# Git Commands
 
 if there are file that are not removed even after the hard reset then execute the below command.A better way is to use git clean: (Warning: using the -x flag as below will cause git to delete ignored files.)
-# Git Commands
+
 
 `git clean -d -x -f`
 
