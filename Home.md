@@ -42,6 +42,13 @@ spring.datasource.validationQuery = SELECT
 
 # Docker 
 ## Commands
+
+The lsb_release -cs sub-command below returns the name of your Ubuntu distribution, such as xenial. Sometimes, in a distribution like Linux Mint, you might need to change $(lsb_release -cs) to your parent Ubuntu distribution. For example, if you are using Linux Mint Tessa, you could use bionic
+
+To know which distro is the current linux system run `lsb_release -cs`
+it will show bionic/ or artful/ bionic/ cosmic/ disco/ trusty/ xenial/ yakkety/ zesty/
+
+
 ```
 Stop              docker stop $(docker ps -a -q)
 Remove Container  docker rm $(docker ps -a -q)
