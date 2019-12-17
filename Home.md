@@ -63,6 +63,8 @@ To Disable        sudo systemctl disable docker
 sudo mkdir -p /etc/systemd/system/docker.service.d
 Create a file called /etc/systemd/system/docker.service.d/http-proxy.conf that adds the HTTP_PROXY environment variable:
 
+Always run this to avoid putting sudo eveythime in from of the command
+`sudo usermod -aG docker $(whoami)`
 ```
 [Service]
 Environment="HTTP_PROXY=http://proxyname:80/" "NO_PROXY=localhost,127.0.0.1"
