@@ -1,4 +1,5 @@
 ### Eclipse MicroProfile
+As a developer you don't need to just learning new framework and tools because you want to move newer microservices baed architecture but rather utilizes the existing knowledge and experience you gained over the years with Java SE and EE development.
 Eclipse MicroProfile is a collection of community-driven open source specifications that define an enterprise Java microservices platform. 
 
 * Vendors, champions get together to form Eclipse MicroProfile project in June 2016
