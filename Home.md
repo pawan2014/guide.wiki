@@ -236,3 +236,9 @@ If getting EACCES: permission denied, access then do chown
 sudo chown -R $USER /usr/lib/nodejs/node-v8.11.1-linux-x64
 ```
 
+# Rabbit
+```
+docker pull rabbitmq
+docker run -d --hostname my-rabbit --name some-rabbit -p 4369:4369 -p 5671:5671 -p 5672:5672 -p 15672:15672 rabbitmq
+docker exec some-rabbit rabbitmq-plugins enable rabbitmq_management
+```
