@@ -1,6 +1,5 @@
-## ## # Welcome to the guide wiki!
-
-[Spring Boot](https://github.com/pawan2014/guide/wiki/Spring-Boot)
+# Collection of common commands
+Below are few common used commands for java, linux, docker etc.
 
 # How to Java on Linux
 PPA for installing java is https://launchpad.net/~openjdk-r/+archive/ubuntu/ppa
