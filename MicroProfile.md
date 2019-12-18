@@ -43,7 +43,10 @@ Spring BOOT is a packages as Fat JARs	where as  micro profile as Thin/Skinny JAR
 `
 mvn liberty:run
 mvn liberty:stop
+# Start in Dev mode and listen for changes
+mvn liberty:dev
 `
 
 ## Links
 https://microprofile.io/
+https://start.microprofile.io/
