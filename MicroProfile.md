@@ -38,3 +38,12 @@ like
 ```
 
 Spring BOOT is a packages as Fat JARs	where as  micro profile as Thin/Skinny JARs. They can also be generated as exe native to the platform and can be run as a executable file.              
+
+## Maven Commands
+`
+mvn liberty:run
+mvn liberty:stop
+`
+
+## Links
+https://microprofile.io/
