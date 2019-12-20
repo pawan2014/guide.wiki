@@ -18,4 +18,5 @@
 * CheatSheet - https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 * [CURL Book](https://curl.haxx.se/book.html)
 # Tools
+Using it developers can create JPA class, visualize & modify Database and automates Java EE 8 code generation.
 https://jeddict.github.io/
