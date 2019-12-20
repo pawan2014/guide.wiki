@@ -84,3 +84,8 @@ https://docs.jboss.org/cdi/learn/userguide/CDI-user-guide.html
 https://microprofile.io/
 https://start.microprofile.io/
 https://cloud.ibm.com/docs/java?topic=java-liberty
+
+### Quarkus
+https://quarkus.io/get-started/
+https://lordofthejars.github.io/quarkus-cheat-sheet/
+https://code.quarkus.io/
