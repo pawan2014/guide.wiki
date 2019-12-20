@@ -74,3 +74,4 @@ ADD Sample1.war /config/dropins/
 ## Links
 https://microprofile.io/
 https://start.microprofile.io/
+https://cloud.ibm.com/docs/java?topic=java-liberty
