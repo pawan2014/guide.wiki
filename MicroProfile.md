@@ -71,6 +71,10 @@ ADD Sample1.war /config/dropins/
 * 1. JSR 919 – JavaMail 1.6
 @ https://www.oracle.com/java/technologies/java-ee-glance.html
 
+
+## CDI
+https://docs.jboss.org/cdi/learn/userguide/CDI-user-guide.html
+
 ## Links
 https://microprofile.io/
 https://start.microprofile.io/
