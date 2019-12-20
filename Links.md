@@ -17,3 +17,5 @@
 # Other
 * CheatSheet - https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 * [CURL Book](https://curl.haxx.se/book.html)
+# Tools
+https://jeddict.github.io/
