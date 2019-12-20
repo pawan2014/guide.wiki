@@ -45,6 +45,11 @@ mvn liberty:run
 mvn liberty:stop
 # Start in Dev mode and listen for changes
 mvn liberty:dev
+
+mvn install liberty:start-server
+
+mvn liberty:stop-server
+mvn liberty:start-server
 `
 
 ## Docker Images
