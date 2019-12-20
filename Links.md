@@ -19,6 +19,7 @@
 * [CURL Book](https://curl.haxx.se/book.html)
 # Tools
 Using it developers can create JPA class, visualize & modify Database and automates Java EE 8 code generation.
-```https://jeddict.github.io/
+```
+https://jeddict.github.io/
 https://www.youtube.com/user/JPAModeler/videos
 ```
