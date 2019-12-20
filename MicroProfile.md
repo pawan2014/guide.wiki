@@ -47,6 +47,14 @@ mvn liberty:stop
 mvn liberty:dev
 `
 
+## Docker Images
+Both Open Liberty and WebSphere Liberty provide various base images that you can use as starting points for your Java-based microservices. There are images that use small footprints or OpenJ9 VMs
+```
+FROM open-liberty:microProfile\
+COPY server.xml /config/\
+ADD Sample1.war /config/dropins/
+```
+
 ## Links
 https://microprofile.io/
 https://start.microprofile.io/
