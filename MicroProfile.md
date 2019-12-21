@@ -80,6 +80,19 @@ ADD Sample1.war /config/dropins/
 ## CDI
 https://docs.jboss.org/cdi/learn/userguide/CDI-user-guide.html
 
+
+## Quarkus Commands
+```
+./mvnw quarkus:list-extensions
+./mvnw quarkus:add-extension -Dextensions="hibernate-validator"
+/mvnw quarkus-bootstrap:build-tree 
+
+
+./mvnw compile quarkus:dev
+
+./mvnw package -Pnative
+```
+
 ## Links
 https://microprofile.io/
 https://start.microprofile.io/
