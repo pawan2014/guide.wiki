@@ -16,6 +16,7 @@ More than one Java version installed on your system use the following command to
 `sudo update-alternatives --config java`
 
 # VCode
+For Arch Linux
 `sudo snap install --classic code`
 
 
