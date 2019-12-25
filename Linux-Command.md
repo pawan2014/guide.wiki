@@ -29,3 +29,5 @@ VERSION_CODENAME=bionic
 UBUNTU_CODENAME=bionic
 
 ```
+## PhotoGrapht
+sudo pacman -S rapid-photo-downloader
