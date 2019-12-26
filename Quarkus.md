@@ -20,7 +20,7 @@ The syntax for this is %{profile}.config.key=value.
 %dev.quarkus.http.port=8181
 
 Customer Profile
-create a variable QUARKUS_PROFILE environment variable
+create a variable `QUARKUS_PROFILE` environment variable
 and then set `%staging.quarkus.http.port=9999`
 
 # Build
