@@ -8,10 +8,11 @@ System.out.println(cf.get());
 ```
 # Configuration
 override using system properties:
-for a runner jar: java -Dquarkus.datasource.password=youshallnotpass -jar target/myapp-runner.jar
-for a native executable: ./target/myapp-runner -Dquarkus.datasource.password=youshallnotpass
+for a runner jar: 
+`java -Dquarkus.datasource.password=youshallnotpass -jar target/myapp-runner.jar`
+for a native executable: `./target/myapp-runner -Dquarkus.datasource.password=youshallnotpass`
 using environment variables:
-for a runner jar: export QUARKUS_DATASOURCE_PASSWORD=youshallnotpass ; java -jar target/myapp-runner.jar
+for a runner jar: `export QUARKUS_DATASOURCE_PASSWORD=youshallnotpass ; java -jar target/myapp-runner.jar`
 
 # Build
 ```
