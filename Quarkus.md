@@ -58,7 +58,29 @@ Interceptors
 Business method interceptors: @AroundInvoke
 Interceptors for lifecycle event callbacks: @PostConstruct, @PreDestroy, @AroundConstruct
 
+> CDI beans are created lazily, when needed
+A normal scoped bean (@ApplicationScoped, @RequestScoped, etc.) is needed when a method is invoked upon an 
 
+injected instance (contextual reference per the specification)
+A bean with a pseudo-scope (@Dependent and @Singleton ) is created when injected.
+
+### Constructor Injection
+```
+@ApplicationScoped
+public class MyCoolService {
+
+  private SimpleProcessor processor;
+
+  MyCoolService() { // dummy constructor needed
+  }
+
+  @Inject // constructor injection
+  MyCoolService(SimpleProcessor processor) {
+    this.processor = processor;
+  }
+}
+//There is no need to declare dummy constructors for normal scoped bean in Quarkus - they are generated automatically. Also if there’s only one constructor there is no need for @Inject.
+```
 
 # Build
 ```
