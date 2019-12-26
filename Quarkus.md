@@ -50,6 +50,16 @@ public class CounterBean {
     }
 }
 ```
+
+Scopes
+@Dependent, @ApplicationScoped, @Singleton, @RequestScoped and @SessionScoped
+
+Interceptors
+Business method interceptors: @AroundInvoke
+Interceptors for lifecycle event callbacks: @PostConstruct, @PreDestroy, @AroundConstruct
+
+
+
 # Build
 ```
 mvnw clean package
