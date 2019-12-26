@@ -23,6 +23,33 @@ Customer Profile
 create a variable `QUARKUS_PROFILE` environment variable
 and then set `%staging.quarkus.http.port=9999`
 
+# CDI
+Quarkus is using GraalVM to build a native executable. One of the limitations of GraalVM is the usage of Reflection. Reflective operations are supported but all relevant members must be registered for reflection explicitly. Those registrations result in a bigger native executable.
+You can use package-private modifiers:
+
+```
+@ApplicationScoped
+public class CounterBean {
+
+    @Inject
+    CounterService counterService; 
+
+    void onMessage(@Observes Event msg) { 
+    }
+}
+
+
+// A package-private constructor injection. @Inject is optional in this particular case.
+@ApplicationScoped
+public class CounterBean {
+
+    private CounterService service;
+
+    CounterBean(CounterService service) { 
+      this.service = service;
+    }
+}
+```
 # Build
 ```
 mvnw clean package
