@@ -16,6 +16,13 @@ using environment variables:
 for a runner jar: 
 `export QUARKUS_DATASOURCE_PASSWORD=youshallnotpass ; java -jar target/myapp-runner.jar`
 
+The syntax for this is %{profile}.config.key=value. 
+%dev.quarkus.http.port=8181
+
+Customer Profile
+create a variable QUARKUS_PROFILE environment variable
+and then set `%staging.quarkus.http.port=9999`
+
 # Build
 ```
 mvnw clean package
