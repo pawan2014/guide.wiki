@@ -180,20 +180,6 @@ docker exec some-rabbit rabbitmq-plugins enable rabbitmq_management
 #default username password is guest  at http://localhost:15672/#/
 ```
 
-# Postgres
-```
-sudo docker pull postgres
-sudo docker run --name pk2-postgres -e POSTGRES_PASSWORD=admin -d -p 5432:5432 postgres
-#this will expose the port to the outside of container and then you can connect from DBeaver
-
-#in case to remove existing one use
-docker rm pk2-postgres
-
-#default username is postgres 
-
-#postgres client
-docker run -it --rm --link pk2-postgres:postgres postgres psql -h postgres -U postgres
-```
 
 # Maven Installation
 ```
