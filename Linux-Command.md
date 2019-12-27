@@ -36,4 +36,5 @@ sudo pacman -S rapid-photo-downloader
 ## Maven
 ```
 sudo pacman -S maven
+sudo pacman -Rs maven 
 ``` 
