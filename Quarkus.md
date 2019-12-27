@@ -103,3 +103,7 @@ mvnw quarkus:add-extension -Dextensions="agroal"
 mvnw quarkus:add-extension -Dextensions="jdbc-postgresql"
 
 ```
+Define the Postgress SQL
+```
+jdbc:postgresql:[//][host][:port][/database][?key=value…​]
+```
