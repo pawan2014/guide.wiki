@@ -91,5 +91,8 @@ mvnw clean package -Pnative
 mvnw quarkus:generate-config
 /mvnw quarkus:generate-config -Dfile=application.properties
 
+# Check the Extensions
+ mvn quarkus:list-extensions
+mvn quarkus:add-extension -Dextension=quarkus-jdbc-postgresql
 
 ```
