@@ -31,3 +31,9 @@ UBUNTU_CODENAME=bionic
 ```
 ## PhotoGrapht
 sudo pacman -S rapid-photo-downloader
+
+# Arch Linux
+## Maven
+```
+sudo pacman -S maven
+``` 
