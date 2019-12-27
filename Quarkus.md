@@ -96,3 +96,10 @@ mvnw quarkus:generate-config
 mvn quarkus:add-extension -Dextension=quarkus-jdbc-postgresql
 
 ```
+
+# DB Access
+```
+mvnw quarkus:add-extension -Dextensions="agroal"
+mvnw quarkus:add-extension -Dextensions="jdbc-postgresql"
+
+```
