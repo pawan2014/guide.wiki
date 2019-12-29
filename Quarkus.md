@@ -6,6 +6,9 @@ pass a Supplier as a task to supplyAsync() method. The task will be asynchronous
 CompletableFuture<String> cf = CompletableFuture.supplyAsync(()-> "Hello World!");
 System.out.println(cf.get()); 
 ```
+# Cheat Sheet
+(https://lordofthejars.github.io/quarkus-cheat-sheet/#_what_is_quarkus)
+
 # Configuration
 override using system properties:
 for a runner jar: 
