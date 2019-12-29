@@ -23,6 +23,9 @@ Each vendor implement there own implementation of the micro profile specificatio
 * Run by the community with no single vendor in control.
 * Choose the implementation that works best for you
 
+Allows native binaries via GraalVM. This provides ahead-of-time compilation that creates a native image of your application (native system-dependent machine code and not bytecode). Thus you don’t need to have an own JVM installation to run the code, similar to a compiled C++ or Go application.
+This allows having the advantages of native applications also for Java-based apps like a much faster startup time, less memory usage and a much smaller image
+
 > Note that few of the common concerns that need to be addressed while building the microservice are part of the specification. Config, Fault tolerance, JWT propagation, Health Check, Metrics, Open Tracing , OpenAPI are all inbuilt and uses opensource framework
 
 ### What id the difference between Spring BOOT and Microprofile
