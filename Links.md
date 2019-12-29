@@ -1,6 +1,7 @@
 # GoLang Links
 
 # Micro profile
+(Hibernate + Quarkus)[https://in.relation.to/2019/11/12/hibernate-search-quarkus/]
 
 # Micro services
 
