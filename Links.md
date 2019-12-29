@@ -1,8 +1,8 @@
 # GoLang Links
 
 # Micro profile
-[hibernate-search-quarkus](https://in.relation.to/2019/11/12/hibernate-search-quarkus/)
-[hibernate-orm-with-panache-in-quarkus](https://in.relation.to/2019/11/19/hibernate-orm-with-panache-in-quarkus/)
+* [hibernate-search-quarkus](https://in.relation.to/2019/11/12/hibernate-search-quarkus/)
+* [hibernate-orm-with-panache-in-quarkus](https://in.relation.to/2019/11/19/hibernate-orm-with-panache-in-quarkus/)
 
 # Micro services
 
