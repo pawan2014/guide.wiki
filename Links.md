@@ -2,6 +2,7 @@
 
 # Micro profile
 [Hibernate + Quarkus](https://in.relation.to/2019/11/12/hibernate-search-quarkus/)
+https://in.relation.to/2019/11/19/hibernate-orm-with-panache-in-quarkus/
 
 # Micro services
 
