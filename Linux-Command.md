@@ -38,3 +38,5 @@ sudo pacman -S rapid-photo-downloader
 sudo pacman -S maven
 sudo pacman -Rs maven 
 ``` 
+Set proxy in Manjaro
+https://github.com/himanshub16/ProxyMan/releases/tag/v3.1.2
