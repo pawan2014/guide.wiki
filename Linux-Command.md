@@ -1,3 +1,8 @@
+# GIT
+```
+git config --global credential.helper 'cache --timeout=3600'
+```
+
 # Common commands
 Create link 
 `sudo ln -s /home/pk/Documents/files mydatafiles`
