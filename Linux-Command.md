@@ -45,3 +45,33 @@ sudo pacman -Rs maven
 ``` 
 Set proxy in Manjaro
 https://github.com/himanshub16/ProxyMan/releases/tag/v3.1.2
+
+
+```
+sudo pacman -Syu
+sudo pacman -Syyu
+// Search for the package
+pacman -Ss smplayer
+// List of packages
+pacman -Ql
+// install package
+sudo pacman -Syu smplayer
+// Remove Package
+sudo pacman -R smplayer
+// Remove the package but let the dependencies instact
+sudo pacman -Rsu smplayer
+// Verify orphan package
+pacman -Qdt
+// Remove Orphan
+sudo pacman -Rs $(pacman -Qdtq)
+// Clear Cache
+sudo pacman -Sc
+// Clear Cache completely
+sudo pacman -Scc
+```
+File is placed in /etc/pacman.conf
+
+
+## Error
+IN case of error of the protobuf error a dd the below line 
+Add IgnorePkg = protobuf to pacman.conf
