@@ -72,6 +72,7 @@ sudo pacman -Scc
 File is placed in /etc/pacman.conf
 
 ## JQ installation
+https://stedolan.github.io/jq/
 ```
 sudo pacman -Syu jq
 ```
