@@ -108,6 +108,7 @@ mvnw quarkus:add-extension -Dextensions="jdbc-postgresql"
 ```
 
 ## Configuration
+```
 quarkus.datasource.url=jdbc:postgresql://localhost:5432/postgres?currentSchema=schema1
 quarkus.datasource.driver=org.postgresql.Driver
 quarkus.datasource.username=user1
@@ -116,7 +117,8 @@ quarkus.datasource.min-size=3
 quarkus.datasource.max-size=13
 
 Auto create of tables
-`#quarkus.hibernate-orm.database.generation=drop-and-create`
+#quarkus.hibernate-orm.database.generation=drop-and-create
+```
 
 Define the Postgress SQL
 ```
