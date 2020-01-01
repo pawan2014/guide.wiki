@@ -71,6 +71,10 @@ sudo pacman -Scc
 ```
 File is placed in /etc/pacman.conf
 
+## JQ installation
+```
+sudo pacman -Syu jq
+```
 
 ## Error
 IN case of error of the protobuf error a dd the below line 
