@@ -102,9 +102,14 @@ mvn quarkus:add-extension -Dextension=quarkus-jdbc-postgresql
 
 # DB Access
 ```
-mvnw quarkus:add-extension -Dextensions="agroal"
-mvnw quarkus:add-extension -Dextensions="jdbc-postgresql"
+./mvnw quarkus:add-extension -Dextensions="agroal"
+./mvnw quarkus:add-extension -Dextensions="jdbc-postgresql"
 
+./mvnw quarkus:list-extensions
+./mvnw quarkus:add-extension -Dextensions="hibernate-validator"
+./mvnw quarkus-bootstrap:build-tree 
+./mvnw compile quarkus:dev
+./mvnw package -Pnative
 ```
 
 ## Configuration
