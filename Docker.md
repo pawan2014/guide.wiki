@@ -24,7 +24,7 @@ docker search [image name]
 docker pull base/archlinux
 ```
 
-## Run
+## Run & Start
 ```
 docker run [image name] [command to run]
 docker run [container ID]
@@ -35,10 +35,25 @@ docker run -t -i busybox:10.0
 // Run with a specific command to be executed in sh
 docker run busybox echo hello world!
 
+docker start [options] CONTAINER
+  -a, --attach        # attach stdout/err
+  -i, --interactive   # attach stdin
+
+
+
 // Share Data
 docker run -d -P --name test-container -v /home/user/vm-share:/data archlinux
 
 ```
+### Execute
+```
+docker exec [options] CONTAINER COMMAND
+-d, --detach        # run in background
+-i, --interactive   # stdin
+-t, --tty           # interactive
+docker exec 649ddf7da002 echo SAM
+```
+
 ### Stats
 ```
 docker stats
@@ -77,6 +92,8 @@ docker pull nginx:1.10.0
 docker start containerid
 // Attach to the running container
 docker attach containerid
+
+docker kill $ID
 ```
 ## Write
 Create a new Image and push
@@ -84,20 +101,43 @@ Create a new Image and push
 docker commit [container ID] [image name]
 ```
 
-## Delete
+## Delete & Clean
 
 ```
 docker rm [container ID]
 docker rm containerid
 docker rmi imagename
+
+// Cleans up dangling images, containers, volumes,
+docker system prune
+// Additionally remove any stopped containers and all unused images (not just dangling images)
+docker system prune -a
+
+//Stop all running containers
+docker stop $(docker ps -a -q)
+
+//Delete stopped containers
+docker container prune
+
+//Delete all the volumes
+docker volume prune
 ```
 
 ## Flags
 ```
--it Interactive & attach TTY input
--d  Run in detach mode
---name give a name to container
---restart when container should restart (on-failure,always, unless-stopped)
+   -d  Run in detach mode
+      --restart when container should restart (on-failure,always, unless-stopped)
+  -a, --attach                attach stdout/err
+  -i, --interactive           attach stdin (interactive)
+  -t, --tty                   pseudo-tty
+      --name NAME             name your image
+  -p, --publish 5000:5000     port map
+      --expose 5432           expose a port to linked containers
+  -P, --publish-all           publish all ports
+      --link container:alias  linking
+  -v, --volume `pwd`:/app     mount (absolute paths needed)
+  -e, --env NAME=hello        env vars
+
 ```
 
 # Postgres
