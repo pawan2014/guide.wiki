@@ -10,7 +10,6 @@ systemctl start docker.service
 systemctl enable docker.service
 ```
 The first command immediately starts the Docker daemon, and the second command ensures that the daemon will start automatically on bootup.
-
 ```
 groupadd docker
 gpasswd -a user docker [replace user with your username
@@ -23,22 +22,31 @@ docker version
 docker info
 docker search [image name]
 docker pull base/archlinux
+```
 
+## Run
+```
 docker run [image name] [command to run]
 docker run [container ID]
 docker stop [container ID]
 
-docker ps
-docker commit [container ID] [image name]
-docker rm [container ID]
+docker run -ti busybox:latest
+docker run -t -i busybox:10.0
+// Run with a specific command to be executed in sh
+docker run busybox echo hello world!
 
-docker stats
-docker stats [container ID] [container ID] [container ID]
 // Share Data
 docker run -d -P --name test-container -v /home/user/vm-share:/data archlinux
-docker attach [container ID]
+
 ```
-SSH 
+### Stats
+```
+docker stats
+docker stats [container ID] [container ID] [container ID]
+
+```
+### SSH
+ 
 ```
 docker run -d -p 2222:22 \
  -v /var/run/docker.sock:/var/run/docker.sock \
@@ -47,18 +55,11 @@ docker run -d -p 2222:22 \
 
 ssh -p 2222 localhost
 ```
-Also you can use the docker exec command to run a command in a running container. For example:
- docker exec -it <container> bash
+Also you can use the docker exec command to run a command in a running container. For example: docker exec -it <container> bash
 
-## Run
-```
-docker run -t -i busybox:latest
-docker run -t -i busybox:10.0
-// Run with a specific command to be executed in sh
-docker run busybox echo hello world!
 
-```
 ## Process & Images
+
 ```
 // Show all the containers
 docker ps -a 
@@ -76,13 +77,21 @@ docker pull nginx:1.10.0
 docker start containerid
 // Attach to the running container
 docker attach containerid
+```
+## Write
+Create a new Image and push
+```
+docker commit [container ID] [image name]
+```
 
 ## Delete
+
 ```
+docker rm [container ID]
 docker rm containerid
 docker rmi imagename
 ```
-```
+
 ## Flags
 ```
 -it Interactive & attach TTY input
@@ -90,6 +99,7 @@ docker rmi imagename
 --name give a name to container
 --restart when container should restart (on-failure,always, unless-stopped)
 ```
+
 # Postgres
 ```
 sudo docker pull postgres
