@@ -1,6 +1,6 @@
 # Commands
 
-Installation
+## Installation
 Docker stores images and containers in /var/lib/docker. 
 
 `pacman -S docker`
@@ -17,11 +17,12 @@ gpasswd -a user docker [replace user with your username
 ```
 The first command creates a new group called docker, and the second command adds a user to the group. Don’t forget to re-login to apply the changes.
 
+## Basic
 ```
 docker version
 docker info
-docker pull base/archlinux
 docker search [image name]
+docker pull base/archlinux
 
 docker run [image name] [command to run]
 docker run [container ID]
@@ -49,6 +50,39 @@ ssh -p 2222 localhost
 Also you can use the docker exec command to run a command in a running container. For example:
 # docker exec -it <container> bash
 
+## Run
+```
+docker run -t -i busybox:latest
+docker run -t -i busybox:10.0
+// Run with a specific command to be executed in sh
+docker run busybox echo hello world!
+
+```
+## Process & Images
+```
+// Show all the container
+docker ps -a 
+// Show only running containers
+docker ps
+// show the last stooped container
+docker ps -l
+
+// Show all images
+docker images
+
+// Start a container
+docker start containerid
+// Attach to the running container
+docker attach containerid
+
+```
+## Flags
+```
+-it Interactive & attach TTY input
+-d  Run in detach mode
+--name give a name to container
+--restart when container should restart (on-failure,always, unless-stopped)
+```
 # Postgres
 ```
 sudo docker pull postgres
