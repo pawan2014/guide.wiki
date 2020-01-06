@@ -48,7 +48,7 @@ docker run -d -p 2222:22 \
 ssh -p 2222 localhost
 ```
 Also you can use the docker exec command to run a command in a running container. For example:
-# docker exec -it <container> bash
+ docker exec -it <container> bash
 
 ## Run
 ```
@@ -60,7 +60,7 @@ docker run busybox echo hello world!
 ```
 ## Process & Images
 ```
-// Show all the container
+// Show all the containers
 docker ps -a 
 // Show only running containers
 docker ps
@@ -69,12 +69,19 @@ docker ps -l
 
 // Show all images
 docker images
+// Pull image
+docker pull nginx:1.10.0
 
 // Start a container
 docker start containerid
 // Attach to the running container
 docker attach containerid
 
+## Delete
+```
+docker rm containerid
+docker rmi imagename
+```
 ```
 ## Flags
 ```
