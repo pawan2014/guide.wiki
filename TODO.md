@@ -1,0 +1,1 @@
+* Check on AMQP 0-9-1 Model Explained
