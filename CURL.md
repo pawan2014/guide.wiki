@@ -15,5 +15,11 @@ curl -d @request.json -H 'Content-Type: application/json'  -X PUT http://localho
 curl -X DELETE http://localhost:8082/spring-rest/foos/9
 
 -Change HOST
-curl -H "Host: com.baeldung" http://example.com/
+curl -H "Host: com.xyz" http://example.com/
+curl http://localhost:8083/api/heroes/hello: HTTP GET on a given URL.
+curl -X GET http://localhost:8083/api/heroes/hello: Same effect as the previous command, an HTTP GET on a given URL.
+curl -v http://localhost:8083/api/heroes/hello: HTTP GET on a given URL with verbose mode on.
+curl -H 'Content-Type: application/json' http://localhost:8083/api/heroes/hello: HTTP GET on a given URL passing the JSON Content Type in the HTTP Header.
+curl -X DELETE http://localhost:8083/api/heroes/1: HTTP DELETE on a given URL.
+
 ```
