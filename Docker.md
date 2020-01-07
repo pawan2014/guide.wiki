@@ -17,6 +17,7 @@ gpasswd -a user docker [replace user with your username
 The first command creates a new group called docker, and the second command adds a user to the group. Don’t forget to re-login to apply the changes.
 
 ## Basic
+Note Ctrl+P Ctrl+Q let the container running but detach the terminal
 ```
 docker version
 docker info
