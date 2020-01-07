@@ -27,6 +27,7 @@ https://www.youtube.com/watch?v=b1RsNXGLuUk&list=PLEx5khR4g7PIEfXSB9bDS4lB-J9stO
 ### REST 
 * https://restcountries.eu/#api-endpoints-list-of-codes
 * https://quotes.rest/#!/qod/get_qod
+* https://talaikis.com/random_quotes_api/
 # Tools
 Using it developers can create JPA class, visualize & modify Database and automates Java EE 8 code generation.
 ```
