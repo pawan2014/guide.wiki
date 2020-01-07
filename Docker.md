@@ -94,6 +94,8 @@ docker start containerid
 docker attach containerid
 
 docker kill $ID
+export CONTAINER_ID = $(docker container ls | grep mycontainer| awk '{print $1}')
+echo $CONTAINER_ID 
 ```
 ## Write
 Create a new Image and push
