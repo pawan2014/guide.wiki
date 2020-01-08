@@ -160,6 +160,81 @@ docker image ls
 docker image history mynew-alpine
 ```
 
+
+
+
+## DockerFile
+
+### Deifne Labels
+```
+LABEL label1="value1" \
+label2="value2" \
+lable3="value3"
+
+LABEL version="Service v1.0"
+```
+
+### Copy
+```
+COPY <src>... <dest>
+// copy and create file
+COPY file* tmp/output/
+// Copy content of folder 1
+COPY folder1 folder1/
+```
+### Add 
+Source can be folders,file a  local .tar file or even a URL. tar file is unziped into the target directory
+```
+ADD <src>... <dest>
+
+```
+
+### Define the working directory. 
+if directory doesnot exit it will be created and change to. in docker file you can change to new directory
+
+```
+WORKDIR output
+```
+### Env
+While building image passing paramater to --env can overwrite the value. Note ENVs persist into running containers
+
+```
+ENV <key>=<value>
+ENV 
+```
+### Volume
+```
+VOLUME ["/tempdaya"]
+VOLUME /var/postdb /var/out/temp
+
+```
+### RUN
+You can execute any command in the container. two way one in exec format 2nd as you would type in terminal
+```
+RUN echo "hello world" > /temp/greeting.txt
+RUN ["/bin/bash", "-c", "echo my first run> /temp/greeting.txt"]
+```
+### CMD
+What should be the default action taken you run a container. the command that will be executed on the launch. Command itself can be overidden when running as container 
+```
+CMD command p1 p1
+CMD ls -a
+
+```
+### ENTRYPOINT
+enterpoint works like CMD but it will not allow to overrise the command  when running container.
+```
+ENTRYPOINT ["ab"]
+
+//you can then run 
+docker run ab http://xyz.com/
+```
+
+### Expose
+```
+EXPOSE <port> [<port>/<protocol>...]
+```
+
 # Postgres
 ```
 sudo docker pull postgres
