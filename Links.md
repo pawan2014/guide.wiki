@@ -17,6 +17,8 @@ https://www.youtube.com/watch?v=b1RsNXGLuUk&list=PLEx5khR4g7PIEfXSB9bDS4lB-J9stO
 
 # Linux
 
+# ML
+* Build machine learning applications at any scale(Using Ray) https://ray.io/
 # RPA(Automation)
 
 # Other
