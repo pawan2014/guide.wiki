@@ -234,7 +234,21 @@ docker run ab http://xyz.com/
 ```
 EXPOSE <port> [<port>/<protocol>...]
 ```
+### Data Sharing
+Share data using the  Volumne mount type. can create a volume explicitly using the docker volume create. volume, it is stored within a directory on the Docker host.
+Back up, restore, or migrate data easily from one docker host to another
+```
+docker volume
+docker volume create pf-volume
 
+// check the mount point
+docker volume inspect pf-volume -f "{{json .Mountpoint}}"
+docker volume inspect pf-volume
+docker volume rm pf-volume
+
+docker run -d --name devtest -v myvol2:/app nginx:latest
+docker run -d --name=nginxtest -v nginx-vol:/usr/share/nginx/html nginx:latest
+```
 # Postgres
 ```
 sudo docker pull postgres
