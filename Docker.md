@@ -228,6 +228,11 @@ ENTRYPOINT ["ab"]
 
 //you can then run 
 docker run ab http://xyz.com/
+
+// CMD can be used to pass on the parameter to the cammnd executed by enterypoint
+
+ENTRYPOINT ["nginx"]
+CMD ["-g", "daemon off;"]
 ```
 
 ### Expose
