@@ -23,8 +23,11 @@ sudo systemctl start virtlogd.service
 sudo systemctl enable virtlogd.service
 
 sudo pacman -Sy docker-machine
+// Install using the UI
+yaourt -Sy docker-machine-driver-kvm2
 
 
+minikube start --vm-driver kvm2
 ```
 
 
