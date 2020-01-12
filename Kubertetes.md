@@ -10,7 +10,20 @@ sudo install minikube /usr/local/bin/
 
 
 // Arch linux 
-sudo pacman -S virtualbox
+KVM and dnsmasq.
+
+sudo pacman -Sy libvirt qemu ebtables dnsmasq
+sudo usermod -a -G libvirt $(whoami)
+newgrp libvirt
+
+sudo systemctl start libvirtd.service
+sudo systemctl enable libvirtd.service
+ 
+sudo systemctl start virtlogd.service
+sudo systemctl enable virtlogd.service
+
+sudo pacman -Sy docker-machine
+
 
 ```
 
