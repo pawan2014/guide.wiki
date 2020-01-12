@@ -32,3 +32,4 @@ minikube start --vm-driver kvm2
 
 
 https://dev.to/setevoy/kubernetes-running-minikube-on-arch-linux-ne2
+https://www.howtoforge.com/learning-kubernetes-locally-via-minikube-on-linux-manjaro-archlinux/
