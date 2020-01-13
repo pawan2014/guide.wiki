@@ -15,6 +15,12 @@ sudo pacman -Sy docker-machine
 yay -Sy docker-machine-driver-kvm2
 yay -Sy minikube-bin kubectl-bin
 ```
+if there is a error " Suggestion: Your host does not support KVM virtualization. Ensure that qemu-kvm is installed, and run 'virt-host-validate' to debug the problem". installed the below
+```
+sudo pacman -S virt-manager qemu vde2 ebtables dnsmasq bridge-utils openbsd-netcat
+sudo systemctl enable libvirtd.service
+sudo systemctl start libvirtd.service
+```
 ### Test Installation
 ```
 minikube start --vm-driver kvm2
