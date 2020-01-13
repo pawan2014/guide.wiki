@@ -30,6 +30,15 @@ yaourt -Sy docker-machine-driver-kvm2
 minikube start --vm-driver kvm2
 ```
 
+### Install Yay for Yaourt
+```
+sudo pacman -S git
+$ git clone https://aur.archlinux.org/yay.git
+$ cd yay
+$ makepkg -si
+
+yay -S <package-name-here>
+```
 
 https://dev.to/setevoy/kubernetes-running-minikube-on-arch-linux-ne2
 https://www.howtoforge.com/learning-kubernetes-locally-via-minikube-on-linux-manjaro-archlinux/
