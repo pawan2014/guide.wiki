@@ -18,6 +18,9 @@ yay -Sy minikube-bin kubectl-bin
 ### Test Installation
 ```
 minikube start --vm-driver kvm2
+minikube status
+kubectl cluster-info
+kubectl get nodes
 ```
 
 ### Install Yay Instead Yaourt
