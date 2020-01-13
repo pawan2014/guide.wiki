@@ -26,6 +26,7 @@ https://www.youtube.com/watch?v=b1RsNXGLuUk&list=PLEx5khR4g7PIEfXSB9bDS4lB-J9stO
 * CheatSheet - https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 * [CURL Book](https://curl.haxx.se/book.html)
 * [Framework maping Bean-to-Bean] MapStruct is a code generator that greatly simplifies the implementation of mappings between Java bean types based on a convention over configuration approach.(https://mapstruct.org/news/2019-12-06-mapstruct-and-quarkus/)
+* https://github.com/magda-io/magda
 * Fake Name generation github https://github.com/DiUS/java-faker
 ### REST 
 * https://restcountries.eu/#api-endpoints-list-of-codes
