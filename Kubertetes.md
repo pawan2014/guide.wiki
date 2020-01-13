@@ -15,6 +15,10 @@ sudo pacman -Sy docker-machine
 yay -Sy docker-machine-driver-kvm2
 yay -Sy minikube-bin kubectl-bin
 ```
+### Test Installation
+```
+minikube start --vm-driver kvm2
+```
 
 ### Install Yay Instead Yaourt
 ```
