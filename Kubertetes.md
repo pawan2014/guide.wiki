@@ -1,6 +1,21 @@
 
 ## Minikube
-installation
+### Installation
+```
+sudo pacman -Sy libvirt qemu ebtables dnsmasq
+sudo usermod -a -G libvirt $(whoami)
+newgrp libvirt
+sudo systemctl start libvirtd.service
+sudo systemctl enable libvirtd.service
+ 
+sudo systemctl start virtlogd.service
+sudo systemctl enable virtlogd.service
+
+sudo pacman -Sy docker-machine
+yay -Sy docker-machine-driver-kvm2
+yay -Sy minikube-bin kubectl-bin
+```
+
 
 ```
 curl -Lo minikube https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64 \
@@ -30,7 +45,7 @@ yaourt -Sy docker-machine-driver-kvm2
 minikube start --vm-driver kvm2
 ```
 
-### Install Yay for Yaourt
+### Install Yay Instead Yaourt
 ```
 sudo pacman -S git
 $ git clone https://aur.archlinux.org/yay.git
