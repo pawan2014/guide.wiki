@@ -39,5 +39,10 @@ $ makepkg -si
 yay -S <package-name-here>
 ```
 
+### Error
+* run virt-host-validate 
+QEMU: Checking for hardware virtualization                                 : FAIL (Only emulated CPUs are available, performance will be significantly limited)
+
+
 https://dev.to/setevoy/kubernetes-running-minikube-on-arch-linux-ne2
 https://www.howtoforge.com/learning-kubernetes-locally-via-minikube-on-linux-manjaro-archlinux/
