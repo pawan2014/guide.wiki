@@ -14,6 +14,7 @@
 
 # Kubernetes 
 https://www.youtube.com/watch?v=b1RsNXGLuUk&list=PLEx5khR4g7PIEfXSB9bDS4lB-J9stOynD
+https://github.com/kelseyhightower/kubernetes-the-hard-way
 
 # Linux
 
