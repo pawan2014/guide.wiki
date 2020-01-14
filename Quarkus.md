@@ -99,6 +99,14 @@ mvnw quarkus:generate-config
 mvn quarkus:add-extension -Dextension=quarkus-jdbc-postgresql
 
 ```
+### Native Build
+Use the link for Graal VM https://github.com/oracle/graal/releases/download/vm-19.2.1/graalvm-ce-linux-amd64-19.2.1.tar.gz
+and set the below
+```
+export JAVA_HOME=/usr/lib/jvm/java-8-openjdk
+export GRAALVM_HOME=/home/pk/programs/graalvm-ce-java8-19.3.0.2/
+export PATH=$PATH:$GRAALVM_HOME/bin
+```
 
 # DB Access
 ```
