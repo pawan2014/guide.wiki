@@ -106,6 +106,9 @@ and set the below
 export JAVA_HOME=/usr/lib/jvm/java-8-openjdk
 export GRAALVM_HOME=/home/pk/programs/graalvm-ce-19.2.1
 export PATH=$PATH:$GRAALVM_HOME/bin
+
+//after this install the native image
+${GRAALVM_HOME}/bin/gu install native-image
 ```
 execute the command ./mvnw package -Pnative
 
