@@ -104,7 +104,7 @@ Use the link for Graal VM https://github.com/oracle/graal/releases/download/vm-1
 and set the below
 ```
 export JAVA_HOME=/usr/lib/jvm/java-8-openjdk
-export GRAALVM_HOME=/home/pk/programs/graalvm-ce-java8-19.3.0.2/
+export GRAALVM_HOME=/home/pk/programs/graalvm-ce-19.2.1
 export PATH=$PATH:$GRAALVM_HOME/bin
 ```
 execute the command ./mvnw package -Pnative
