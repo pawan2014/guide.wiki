@@ -29,6 +29,13 @@ kubectl cluster-info
 kubectl get nodes
 ```
 
+## Commands
+```
+kubectl delete -n default deployment myhelloworld-v3
+kubectl delete -n default service myhelloworld
+
+```
+
 ### Install Yay Instead Yaourt
 ```
 sudo pacman -S git
