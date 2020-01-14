@@ -1,5 +1,8 @@
 
 ## Minikube
+NOTE
+> Please note that eval $(minikube docker-env) enables us to interact and build against docker daemon inside the minikube VM.
+
 ### Installation KVM and minikube-bin
 ```
 sudo pacman -Sy libvirt qemu ebtables dnsmasq
@@ -27,12 +30,25 @@ minikube start --vm-driver kvm2
 minikube status
 kubectl cluster-info
 kubectl get nodes
+
+kubectl get namespace
+kubectl create namespace dev
+
+kubectl get pods
+kubectl get deployments
+kubectl get services
+kubectl get ingress
+kubectl get nodes
+
 ```
 
 ## Commands
 ```
 kubectl delete -n default deployment myhelloworld-v3
 kubectl delete -n default service myhelloworld
+
+kubectl run DEPLOYMENTNAME --image=<IMAGE>:latest --port=8080 --image-pull-policy=IfNotPresent
+kubectl expose deployment DEPLOYMENTNAME --type=NodePort
 
 ```
 
