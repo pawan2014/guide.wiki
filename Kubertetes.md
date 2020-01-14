@@ -1,7 +1,7 @@
 
 ## Minikube
 NOTE
-> Please note that eval $(minikube docker-env) enables us to interact and build against docker daemon inside the minikube VM.
+> Please note that eval $(minikube docker-env) enables us to interact and build against docker daemon inside the minikube VM. So before building the image run this command and then run the docker build
 
 ### Installation KVM and minikube-bin
 ```
