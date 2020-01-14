@@ -112,6 +112,8 @@ ${GRAALVM_HOME}/bin/gu install native-image
 ```
 execute the command ./mvnw package -Pnative
 
+In addition to the regular files, the build also produces target/getting-started-1.0-SNAPSHOT-runner. You can run it using: ./target/getting-started-1.0-SNAPSHOT-runner.
+
 # DB Access
 ```
 ./mvnw quarkus:add-extension -Dextensions="agroal"
