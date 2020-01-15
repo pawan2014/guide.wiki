@@ -145,3 +145,4 @@ jdbc:postgresql:[//][host][:port][/database][?key=value…​]
 ```
 ## Quarkus Panache
 https://in.relation.to/2019/11/12/hibernate-search-quarkus/
+https://docs.jboss.org/hibernate/orm/3.3/reference/en/html/queryhql.html
