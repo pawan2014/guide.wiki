@@ -10,6 +10,9 @@
 
 # Domain Driven Design
 
+# JPA
+* https://www.objectdb.com/java/jpa/persistence/retrieve#Retrieval_by_Eager_Fetch
+
 # Agile
 
 # Kubernetes 
