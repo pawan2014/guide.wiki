@@ -20,6 +20,7 @@ https://www.youtube.com/watch?v=b1RsNXGLuUk&list=PLEx5khR4g7PIEfXSB9bDS4lB-J9stO
 https://github.com/kelseyhightower/kubernetes-the-hard-way
 
 # Linux
+https://www.fosslinux.com/4319/how-to-install-macos-theme-and-icons-in-manjaro-xfce.htm
 
 # ML
 * Build machine learning applications at any scale(Using Ray) https://ray.io/
