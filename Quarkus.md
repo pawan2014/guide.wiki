@@ -149,8 +149,8 @@ https://docs.jboss.org/hibernate/orm/3.3/reference/en/html/queryhql.html
 
 ## Kubernetes
 if you are running locally the for image to be identified and picked by the minikube run this command and then build the docker image
-# For minishift use "eval $(minishift docker-env)" instead
-eval $(minikube docker-env)
+For minishift use "eval $(minishift docker-env)" instead eval $(minikube docker-env)
+and then do docker build -f 
 
 To pick the ip address automatically use the command 
 
