@@ -44,6 +44,11 @@ kubectl get nodes
 
 ## Commands
 ```
+// Appply
+kubectl apply -f ./my-manifest.yaml
+kubectl apply -f ./dir 
+kubectl create deployment nginx --image=nginx 
+
 kubectl delete -n default deployment myhelloworld-v3
 kubectl delete -n default service myhelloworld
 
