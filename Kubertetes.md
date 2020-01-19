@@ -69,3 +69,15 @@ QEMU: Checking for hardware virtualization                                 : FAI
 
 https://dev.to/setevoy/kubernetes-running-minikube-on-arch-linux-ne2
 https://www.howtoforge.com/learning-kubernetes-locally-via-minikube-on-linux-manjaro-archlinux/
+
+## Productivity
+setup autocomplete in bash into the current shell,
+```
+source <(kubectl completion bash) #  
+echo "source <(kubectl completion bash)" >> ~/.bashrc #
+
+//Shortcut
+alias k=kubectl
+complete -F __start_kubectl k
+
+```
