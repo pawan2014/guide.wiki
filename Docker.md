@@ -151,6 +151,8 @@ docker volume prune
 Create a image from alpine , install the ping and then commit to a new version. See the history and diff from base image
 
 ```
+docker build -f src/main/docker/Dockerfile.native -t quarkus-quickstart/quickstart .
+
 docker container run -it --name mynewv1 alpine /bin/sh
 apk update && apk add iputils
 docker container ls -a | grep sample
