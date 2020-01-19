@@ -155,3 +155,8 @@ and then do `docker build -f `
 To pick the ip address automatically use the command 
 
 `curl $(minikube service quarkus-quickstart --url)/hello`
+
+```
+docker build -f src/main/docker/Dockerfile.jvm -t pk/project-service .
+
+```
