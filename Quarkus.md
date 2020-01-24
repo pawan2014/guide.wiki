@@ -116,6 +116,14 @@ In addition to the regular files, the build also produces target/getting-started
 
 # DB Access
 ```
+
+sudo docker pull postgres
+sudo docker run --name pk2-postgres -e POSTGRES_PASSWORD=admin -d -p 5432:5432 postgres
+this will expose the port to the outside of containder and then you can connect from DBeaver
+
+docker rm pk2-postgres
+default username is postgres 
+
 ./mvnw quarkus:add-extension -Dextensions="agroal"
 ./mvnw quarkus:add-extension -Dextensions="jdbc-postgresql"
 
